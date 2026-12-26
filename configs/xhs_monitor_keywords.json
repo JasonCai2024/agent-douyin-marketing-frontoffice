@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-09-01T09:00:00Z",
+  "keywords": [
+    {
+      "keyword": "AI智能体",
+      "category": "行业前沿",
+      "enabled": true,
+      "target_limit": 50,
+      "scan_interval_hours": 12,
+      "last_scanned_at": null,
+      "last_top_note_id": null
+    },
+    {
+      "keyword": "DeepSeek实操",
+      "category": "实用工具",
+      "enabled": true,
+      "target_limit": 50,
+      "scan_interval_hours": 12,
+      "last_scanned_at": null,
+      "last_top_note_id": null
+    },
+    {
+      "keyword": "数据标注",
+      "category": "副业兼职",
+      "enabled": true,
+      "target_limit": 30,
+      "scan_interval_hours": 24,
+      "last_scanned_at": null,
+      "last_top_note_id": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "agent_slug": "agent-douyin-marketing-frontoffice",
+  "version": "6.3.1",
+  "root_workspace_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\营销解析",
+  "backlog_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\营销解析\\待研究话题",
+  "completed_research_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\营销解析\\已研究内容",
+  "data_policy": {
+    "default_provider": "opencli",
+    "free_underlying_data_only": true,
+    "no_auto_fallback_to_servicehub": true,
+    "require_user_consent_for_servicehub": true,
+    "asr_note": "仅口播转录 (skill-media-asr-transcriber) 与显式 --with-arr 走 ServiceHub；底层数据（博主/视频/评论/热搜）只走免费 OpenCLI"
+  },
+  "douyin": {
+    "workspace_dir": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\营销解析\\抖音博主",
+    "database_path": "E:\\BaiduSyncdisk\\WorkSpace\\社交媒体\\营销解析\\抖音博主\\douyin_benchmarks.db",
+    "default_crawl_mode": "update",
+    "default_turns": 1,
+    "data_provider": "opencli",
+    "comments_provider": "opencli",
+    "opencli_skill_path": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-douyin-opencli-fetcher\\scripts\\douyin_fetcher.py",
+    "servicehub_skill_path": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-douyin-media-assistant\\scripts\\douyin_tool.py",
+    "asr_skill_path": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-media-asr-transcriber\\scripts\\media_asr.py",
+    "video_download_skill_path": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-video-download\\scripts\\download_video.py",
+    "briefwatcher_skill_path": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-douyin-briefwatcher\\scripts\\douyin_briefwatcher.py",
+    "hot_reporter_skill_path": "E:\\BaiduSyncdisk\\WorkSpace\\ForAgent\\SKILLS-自媒体\\skill-douyin-hot-reporter\\scripts\\douyin_hot_reporter.py",
+    "md_filename_format": "{nickname}_{conv_create_time}_{aweme_id}_{safe_title}.md"
+  }
+}
